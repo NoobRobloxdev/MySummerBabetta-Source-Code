@@ -211,13 +211,10 @@ If you can't find it, create a bug report or contact: [vondranoob233@gmail.com](
 
 - [ ] **Android application** — full mobile release with launcher APK, touch controls, low-end device profile.
 - [ ] **Expanded modloader** — support for `.cfg`/`.txt` → scripted mods (Lua or similar), custom vehicles, NPCs, shops, in-game Mod Menu (enable/disable/reload without restart), mod dependency & version checks, error logging.
-- [ ] **Server maps & direct IP** — dedicated server maps (separate village layouts), `--connect IP:port`, server browser/favorites, server config file (map, max players, jobs, payouts).
 - [ ] **Accounts & password login** — username + password (hashed, never plaintext), login/register screen in launcher, persistent player profiles (money, owned Babettas, tuning, repair count), optional offline/guest mode.
 - [ ] **Map editor** — in-game editor (place houses, roads, trees, shops, spawn points), save/load custom maps, grid snapping + rotation + object palette, export to server map format.
 - [ ] **Server executable** — standalone headless `BabettaServer.exe` (no raylib window), console commands (kick, ban, map change, payout override, broadcast), server logs, RCON-style remote control, Linux build for VPS hosting.
 - [ ] **More in-game features** — weather system (rain, fog, snow, day/night cycle), stamina + fatigue, injury system, more vehicles (Jawa, cars, tractors), more shops and interiors, radio stations in the Babetta, save/load game slots.
-- [ ] **More launcher features** — mod manager UI, server browser + account login, auto-updater, news panel / patch notes, settings (resolution, audio, language SK/EN).
-- [ ] **Game editor** — external editor tool (separate exe) for editing vehicle stats and prices, shop inventories and menus, NPC placement and dialogue, survival values (hunger/thirst rates), export directly into a mod or new map pack.
 - [ ] **Voice chat** — proximity-based push-to-talk voice chat (in-game + multiplayer), Opus codec over UDP with distance falloff, mute/ban controls on the server, per-player volume slider.
 - [ ] **Realistic shaders** — PBR-lite lighting, soft shadows, bloom + motion blur, rain wetness shader, heat shimmer on engine.
 - [ ] **Realistic textures** — higher-resolution Babetta textures (rust, dirt, wear), detailed village materials (asphalt, brick, wood), normal + roughness maps.
