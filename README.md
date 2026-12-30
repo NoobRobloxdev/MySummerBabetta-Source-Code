@@ -232,7 +232,8 @@ If you can't find it, create a bug report or contact: [vondranoob233@gmail.com](
 - [ ] Workshop support for mod sharing.
 - [ ] More villages / multiple maps.
 - [ ] Day/night NPC schedules.
-
+- [ ] 
+     // btw the 0.4.8DEV2Winter is just a 0.4.8DEV3 but unreleased for windows (released for Android)
 ---
 
 ## 🤝 Credits
